@@ -26,3 +26,13 @@
 3. **Fix the starter issue:** <#issue> — small, real, has acceptance criteria, and
    touches <n> files. It is labeled `good-first-issue` on purpose.
 4. **Ship it:** branch, test, open a pull request, watch CI, merge, tag if needed.
+
+## 3. Accounts, keys, and who pays for what
+
+| Thing | Where it lives | Currently owned by | Cost | Rotation / transfer step |
+|---|---|---|---|---|
+| Source repository | Local Computer | Computer Owner | Free | Transfer ownership, then re-add CI secrets |
+| Deploy target | <host> | <name> | <amount / period> | <exact step> |
+| Database | <host> | <name> | <amount / period> | Backups: <where, how often, restore command> |
+| `<THIRD_PARTY_API_KEY>` | host secret store + `.env` | <name> | <plan> | Revoke old key AFTER the new one is live |
+| `<MODEL_API_KEY>` | host secret store | <name> | usage-based | See §6 |
