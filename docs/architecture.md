@@ -140,3 +140,4 @@ An unmarked hole is a landmine.
 | Version | Date | Change | Why |
 |---|---|---|---|
 |V 0.9|11-20-2026|Canidate Release of the Tool|---|
+|V 1.0|11-27-2026|Added NDS Compatibility, Previewing and Renaming Samples|---|
