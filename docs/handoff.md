@@ -13,11 +13,11 @@
 
 | Step | Command | Expected result | If it fails |
 |---|---|---|---|
-| 1 | `<clone command>` | <n> files | — |
-| 2 | `<setup command>` | ends with `<exact success line>` | <the one likely cause> |
-| 3 | `<config step>` | `.env` filled from `.env.example` | see §3 for who owns each key |
-| 4 | `<run command>` | <exact output or URL> | see `docs/runbook.md` §<n> |
-| 5 | `<smoke test command>` | <n> tests pass in <n>s | — |
+| 1 | `git clone https://github.com/GreninjaBoy23D/Capstone-Respiretory.git` | <n> files | — |
+| 2 | `python -m pip install --upgrade pip` | ends with `<exact success line>` | <the one likely cause> |
+| 3 | `copy audio_regions.example.json audio_regions.json` | `.env` filled from `.env.example` | see §3 for who owns each key |
+| 4 | `python import_rom.py` | <exact output or URL> | see `docs/runbook.md` §<n> |
+| 5 | `python -m compileall -q .` | <n> tests pass in <n>s | — |
 
 ## 2. Week one — a ramp that ends in a merged change
 
