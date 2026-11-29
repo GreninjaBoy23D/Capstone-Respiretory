@@ -1,7 +1,29 @@
 # Handoff Guide — ROM to SoundFont Converter
 
+
+## 0. Thirty-second orientation
+
 **What it is:** A tool that can be used to import a video game ROM and convert its audio samples into a SoundFont (a packaged digital instrument bank).
 - **Who uses it:** Digital Music Composers/Creators
 - **Status as of <date>:** v1.0.0
 - **Deployed at:** Local Computer
 - **Start here:** `ROM to Soundfont Converter.cmd` to run it, `docs/architecture.md` to understand it,
+
+## 1. Day one — get it running (target: under 30 minutes)
+
+| Step | Command | Expected result | If it fails |
+|---|---|---|---|
+| 1 | `<clone command>` | <n> files | — |
+| 2 | `<setup command>` | ends with `<exact success line>` | <the one likely cause> |
+| 3 | `<config step>` | `.env` filled from `.env.example` | see §3 for who owns each key |
+| 4 | `<run command>` | <exact output or URL> | see `docs/runbook.md` §<n> |
+| 5 | `<smoke test command>` | <n> tests pass in <n>s | — |
+
+## 2. Week one — a ramp that ends in a merged change
+
+1. **Read** `docs/architecture.md` (20 min) and the ADR index in `docs/adr/`.
+2. **Trace one request** end to end: <name the path, e.g. "scan a barcode">.
+   Files in order: <file> → <file> → <file>.
+3. **Fix the starter issue:** <#issue> — small, real, has acceptance criteria, and
+   touches <n> files. It is labeled `good-first-issue` on purpose.
+4. **Ship it:** branch, test, open a pull request, watch CI, merge, tag if needed.
