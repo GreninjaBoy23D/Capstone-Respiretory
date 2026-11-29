@@ -22,8 +22,7 @@
 ## 2. Week one — a ramp that ends in a merged change
 
 1. **Read** `docs/architecture.md` (20 min) and the ADR index in `docs/adr/`.
-2. **Trace one request** end to end: <name the path, e.g. "scan a barcode">.
-   Files in order: <file> → <file> → <file>.
+2. **Trace one request** end to end: Files in order: import_rom.py → nds_parsing.py/gba_parsing.py → audio_extractor.py → rename_samples.py → sample_preview.py → soundfont_builder.py.
 3. **Fix the starter issue:** <#issue> — small, real, has acceptance criteria, and
    touches <n> files. It is labeled `good-first-issue` on purpose.
 4. **Ship it:** branch, test, open a pull request, watch CI, merge, tag if needed.
