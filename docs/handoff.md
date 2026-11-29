@@ -32,5 +32,5 @@
 | Thing | Where it lives | Currently owned by | Cost | Rotation / transfer step |
 |---|---|---|---|---|
 | Source repository | Local Computer | Computer Owner | Free | Transfer ownership, then re-add CI secrets |
-| Deploy target | Windows Command Prompt | Computers Owner | <amount / period> | |
+| Deploy target | Windows Command Prompt | Computers Owner | None | |
 | Database | imported_roms | ROM to Soundfont Converter | extracted audio, audio reports, imported ROMS, soundfonts | Backups: Folder Generated after importing a ROM |
