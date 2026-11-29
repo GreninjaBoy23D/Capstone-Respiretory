@@ -34,3 +34,11 @@
 | Source repository | Local Computer | Computer Owner | Free | Transfer ownership, then re-add CI secrets |
 | Deploy target | Windows Command Prompt | Computers Owner | None | |
 | Database | imported_roms | ROM to Soundfont Converter | extracted audio, audio reports, imported ROMS, soundfonts | Backups: Folder Generated after importing a ROM |
+
+## 4. Landmines — things that will bite you
+
+1. Game-Specific Audio Extraction
+2. Incorrect or Missing PCM Configuration
+3. SoundFont contains samples from the wrong ROM
+4. Missing dependancies and deployment configuration
+5. SoundFont produces the incorrect instruments.
