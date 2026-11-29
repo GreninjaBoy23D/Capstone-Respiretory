@@ -7,8 +7,8 @@ Programming Languae: Python
 Deployment: Windows Command Prompt Launcher
 
 
-|---|---|
 |Requirment|Specification|
+|---|---|
 |Operating System|Windows 10/11|
 |Language|Python|
 |Python Command|python|
