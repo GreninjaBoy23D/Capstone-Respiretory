@@ -73,4 +73,5 @@ two different hats here — write down which hat you were wearing.
 
 | ID | Title | Req | Sev | Pri | Found by | Status | Fix commit | Regression test |
 |---|---|---|---|---|---|---|---|---|
-| DEF-001 |  |  |  |  |  |  |  |  |
+| DEF-001 | Renaming does not update external sample metadata or manifests that reference the original filename.  | Medium |  |  |  |  |  |  |
+| DEF-002 | Invalid or incorrectly structured PCM configuration files can cause extraction failures.  | Medium |  |  |  |  |  |  |
