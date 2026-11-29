@@ -18,14 +18,14 @@ Where the logs actually live: imported_roms (Audio logs are created within this 
 
 ```
 # start
-{{command}}
-# expected: {{success line}}
+python run "ROM to SoundFont Converter.cmd"
+# expected: === Video Game ROM Importer ===
 
 # stop
-{{command}}
+Press Ctrl + C in the Commmand Prompt to stop the application.
 
 # restart after a config change
-{{command}}
+python "ROM to SoundFont Converter.cmd"
 ```
 
 ## 3. Health check
