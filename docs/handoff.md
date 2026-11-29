@@ -32,7 +32,5 @@
 | Thing | Where it lives | Currently owned by | Cost | Rotation / transfer step |
 |---|---|---|---|---|
 | Source repository | Local Computer | Computer Owner | Free | Transfer ownership, then re-add CI secrets |
-| Deploy target | <host> | <name> | <amount / period> | <exact step> |
-| Database | <host> | <name> | <amount / period> | Backups: <where, how often, restore command> |
-| `<THIRD_PARTY_API_KEY>` | host secret store + `.env` | <name> | <plan> | Revoke old key AFTER the new one is live |
-| `<MODEL_API_KEY>` | host secret store | <name> | usage-based | See §6 |
+| Deploy target | Windows Command Prompt | Computers Owner | <amount / period> | |
+| Database | imported_roms | ROM to Soundfont Converter | extracted audio, audio reports, imported ROMS, soundfonts | Backups: Folder Generated after importing a ROM |
