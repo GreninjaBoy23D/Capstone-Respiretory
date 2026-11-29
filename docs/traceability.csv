@@ -3,8 +3,8 @@ FR-001,functional,Must, Extract Instruments from ROM files by importing them fro
 FR-002,functional,Must, Understand the data location of a ROM when the user imports the file into the tool ,my own decision, ,T-002,acceptance criteria AC-004..005,pass
 FR-003,functional,Must, Map Instruments from the Samples when it finds the data for them so that they can be implemented with a MIDI key-ranged instrument., my own decision, ,T-003,acceptance criteria AC-006,planned
 FR-004,functional,Won't,allow you to import multiple ROM files to create your own custom SoundFont, my own decision, , ,acceptance criteria AC-007,planned
-FR-005,functional,Should,rename an instrument from the extracted samples when clicking on an instrument and double tapping the name,my own decision,,,acceptance criteria AC-008..009,planned
-FR-006,functional,Should, Play a preview of the instrument from the extracted samples when clicking on an instrument and hitting a PLAY Button ,my own decision,,T-006,acceptance criteria AC-010,planned
+FR-005,functional,Should,rename an instrument from the extracted samples when clicking on an instrument and double tapping the name,my own decision,,,acceptance criteria AC-008..009, planned
+FR-006,functional,Should, Play a preview of the instrument from the extracted samples when clicking on an instrument and hitting a PLAY Button ,my own decision,,T-006,acceptance criteria AC-010,pass
 FR-007,functional,Must, create the SoundFont file from the extracted samples by compiling them into a packaged SF2 file format ,my own decision, ,T-001,acceptance criteria AC-001..003,planned
 FR-008,functional,Must, export a SoundFont file from this Tool to their computer's file storage after converting the samples into a SoundFont ,my own decision, ,T-002,acceptance criteria AC-004..005,planned
 FR-009,functional,Won't, group samples categorically when the SoundFont is made, my own decision, ,T-003,acceptance criteria AC-006,planned
