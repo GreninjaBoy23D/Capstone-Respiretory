@@ -7,5 +7,5 @@ py -3 -m venv .venv
 # Step 3: Verify Python Install
 pyhon --version
 
-Step 4: Verify required modules
+# Step 4: Verify required modules
 python -c "import os, shutil, json, struct, wave; print ('Library Ready')"
