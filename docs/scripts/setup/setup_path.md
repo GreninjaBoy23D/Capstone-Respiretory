@@ -1,5 +1,5 @@
 # Step 1 - Create Virtual Environment
-py -3 -m venv .venv
+<py -3 -m venv .venv>
 
 # Step 2 - Activate virtual environment
 .venv\Scripts\activate
