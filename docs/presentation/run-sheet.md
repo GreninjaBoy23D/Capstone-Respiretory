@@ -16,7 +16,7 @@ The run sheet is the contract with the clock. Minutes must sum to 30:00 or less.
 | # | Section | Min | Cum | Slides | Key line (say this even if behind) | Behind? |
 |---|---|---:|---:|---|---|---|
 | 1 | Hook + what it is | 1.5 | 1:30| 1-2 |"The ROM to SoundFont Converter lets a user import a video game ROM file and using its extracted audio samples to create a SoundFont" | KEEP |
-| 2 | Problem + user | 3.0 | 4:30 | 3–5 | "Digital Composers like me would want to use instruments from this specific Game Boy Advance game, but there is no easy way to get its SoundFont." | KEEP |
+| 2 | Problem + user | 3.0 | 4:30 | 3–5 | "Digital Composers like me would want to use instruments from this specific Game Boy Advance game, but there is not an efficient way to create a SoundFont." | KEEP |
 | 3 | Scope: committed vs. cut | | | | | KEEP |
 | 4 | Architecture picture | | | | | KEEP |
 | 5 | The two decisions that mattered | | | | | CUT one |
