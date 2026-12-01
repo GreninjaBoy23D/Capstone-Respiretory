@@ -1,0 +1,79 @@
+# Deck Skeleton — 20 Slides for 30 Minutes
+
+Copy into your repository as `docs/presentation/deck-outline.md`, build from it, then export the
+finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling. Twenty is the target.
+
+| # | Slide | The one thing on it | Sourced from |
+|---|---|---|---|
+| 1 | Title | Project name, your name, one-line description, date | — |
+| 2 | What it is | One sentence, ≤ 25 words, no jargon | `docs/requirements.md` §1 |
+| 3 | The problem | A number or a quote from a real user | Week 2 charter |
+| 4 | Who it is for | One persona, named, with the job they are trying to do | `docs/requirements.md` personas |
+| 5 | What I committed to | MUST requirement count + the top five by ID | requirements + MoSCoW |
+| 6 | What I cut, on purpose | Three cut items, each with a one-clause reason | change log |
+| 7 | Architecture | The context/component diagram. Nothing else. | `docs/architecture.md` |
+| 8 | The data model | Entities and relationships, ≤ 8 boxes | technical specification |
+| 9 | Decision 1 | The choice, the alternative, the reason, the cost | `docs/adr/0003-*.md` |
+| 10 | Decision 2 | Same shape. Pick the one you got *wrong* if you have one. | `docs/adr/00NN-*.md` |
+| 11 | The hard part | The problem that ate the most hours, and how it ended | hours log + defect log |
+| 12 | Demo agenda | Three bullets: what they are about to watch it do | demo script |
+| 13 | **DEMO** | Black slide, or a static screenshot. Do not present *through* it. | — |
+| 14 | Verification | Test counts, coverage if you measured it, what is untested | test results |
+| 15 | Defects | Opened / closed / open-by-severity, and the worst open one | `docs/defect-log.md` |
+| 16 | Non-functional evidence | The measured number for your top NFR, with how you measured | NFR test results |
+| 17 | What did not get done | Three items: what, why, what it would cost to finish | backlog + change log |
+| 18 | Hours, honestly | Planned vs. actual, and the one estimate you blew | hours log |
+| 19 | If I had 240 more hours | Three ranked next steps, from the handoff guide | `docs/handoff.md` |
+| 20 | Questions | Contact + repository URL. Leave it up during Q&A. | — |
+
+**Back-pocket slides (21+, never shown unless asked):** the full requirements table, the traceability
+matrix, the risk register with what actually fired, the AI-usage summary, the deployment diagram,
+the one algorithm you are proud of, the license inventory.
+
+---
+
+## Slide craft — the bad version and the good one
+
+**BAD (slide 9 — a decision slide that defends nothing):**
+
+```
+Technology Choices
+- We chose a modern, industry-standard stack
+- React was selected for its powerful ecosystem and great developer experience
+- SQLite was chosen because it is lightweight and easy to use
+- Overall the architecture is scalable, maintainable, and follows best practices
+```
+
+Four bullets, thirty-eight words, zero decisions. "Modern," "powerful," "best practices," and
+"scalable" are words that survive any project, which means they describe none. A committee cannot
+ask a follow-up question about this slide, so they will ask about something else — and you will
+have spent forty seconds buying nothing.
+
+**GOOD (slide 9 — the same choice, defended):**
+
+```
+ADR-0003 — SQLite, not Postgres
+
+Chose:      SQLite, single file, shipped in the repo
+Rejected:   Postgres — needed a server my $0 hosting tier does not include
+Because:    max 4 concurrent users (NFR-04); one writer is enough
+Costs me:   no concurrent writes; migration is a real project if usage grows
+Evidence:   load test at 4 users, p95 = 180 ms  (docs/tests/load-2026-11-08.md)
+```
+
+Five lines, one decision, one rejected alternative, one constraint, one honest cost, one measurement
+they can check. This slide *invites* the follow-up question — and you already know the answer.
+
+---
+
+## Rules for every slide in the deck
+
+- **One idea per slide.** If you need "and," you need two slides or one fewer idea.
+- **Seven words per bullet, six bullets maximum.** Prose belongs in your mouth, not on the wall.
+- **24 pt minimum body text**, 30 pt or larger for anything that matters. Stand six feet back from
+  your own laptop; if you cannot read it there, the back row cannot read it at all.
+- **Dark text on light background**, or the reverse — high contrast either way. Do not trust a
+  projector's color. See the W3C's accessibility guidance: https://www.w3.org/WAI/
+- **Every number carries its source** in small text: the file it came from, and the date.
+- **No animations, no build-ins, no transitions.** They cost time and break in exported PDFs.
+- **Export to PDF and present from the PDF.** Fonts travel; slide software does not.
