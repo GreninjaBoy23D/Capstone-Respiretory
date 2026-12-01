@@ -20,8 +20,8 @@ The run sheet is the contract with the clock. Minutes must sum to 30:00 or less.
 | 3 | Scope: committed vs. cut | 2.5 | 7:00 | 6–7 | "Twelve Functional Requirments; I commited to six MUST's and two SHOULD's and shipped seven" | KEEP |
 | 4 | Architecture picture | 3.0 | 10:00 | 8–9| | KEEP |
 | 5 | The two decisions that mattered | | | | | CUT one |
-| 6 | Live demo | | | | | KEEP |
-| 7 | Evidence: tests, defects, hours | | | | "Copy the path of your ROM file, and paste it within the tool to import the ROM" | KEEP |
+| 6 | Live demo | | | | "All you need to do is copy the path to your ROM file, and paste it within the tool to import the ROM" | KEEP |
+| 7 | Evidence: tests, defects, hours | | | | | KEEP |
 | 8 | What did not get done | | | | | KEEP |
 | 9 | Lessons / next 240 hours | | | | | CUT |
 | 10 | Questions | | | | | KEEP |
