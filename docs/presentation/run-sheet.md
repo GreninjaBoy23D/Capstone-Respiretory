@@ -21,7 +21,7 @@ The run sheet is the contract with the clock. Minutes must sum to 30:00 or less.
 | 4 | Architecture picture | 3.0 | 10:00 | 8–9| | KEEP |
 | 5 | The two decisions that mattered | | | | | CUT one |
 | 6 | Live demo | | | | | KEEP |
-| 7 | Evidence: tests, defects, hours | | | | | KEEP |
+| 7 | Evidence: tests, defects, hours | | | | "Copy the path of your ROM file, and paste it within the tool to import the ROM" | KEEP |
 | 8 | What did not get done | | | | | KEEP |
 | 9 | Lessons / next 240 hours | | | | | CUT |
 | 10 | Questions | | | | | KEEP |
