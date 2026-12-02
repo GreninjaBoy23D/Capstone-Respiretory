@@ -19,7 +19,7 @@ The run sheet is the contract with the clock. Minutes must sum to 30:00 or less.
 | 2 | Problem + user | 3.0 | 4:30 | 3–5 | "Digital Composers like me would want to use instruments from this specific Game Boy Advance game, but there is not an efficient way to create a SoundFont." | KEEP |
 | 3 | Scope: committed vs. cut | 2.5 | 7:00 | 6–7 | "Twelve Functional Requirments; I commited to six MUST's and two SHOULD's and shipped seven" | KEEP |
 | 4 | Architecture picture | 3.0 | 10:00 | 8–9| "Three Components: Python Code Files, a Command Prompt File, and the ROM a person wants to import  — plus one outside dependency I do not control."| KEEP |
-| 5 | The two decisions that mattered | | | | | CUT one |
+| 5 | The two decisions that mattered | | | | "ADR-0002:." | CUT one |
 | 6 | Live demo | | | | "All you need to do is copy the path to your ROM file, and paste it within the tool to import the ROM" | KEEP |
 | 7 | Evidence: tests, defects, hours | | | | | KEEP |
 | 8 | What did not get done | | | | | KEEP |
