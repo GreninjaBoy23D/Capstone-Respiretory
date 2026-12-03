@@ -5,8 +5,8 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 
 | # | Slide | The one thing on it | Sourced from |
 |---|---|---|---|
-| 1 | Title | Project name, your name, one-line description, date | — |
-| 2 | What it is | One sentence, ≤ 25 words, no jargon | `docs/requirements.md` §1 |
+| 1 | Title | ROM to Soundfont Converter, Kevin Xiong, Create a Digital Instrument package using Video Game ROMS, 12/3/2026 | — |
+| 2 | What it is | This application lets users extract a game's ROM file and convert their instruments into a packaged SoundFont (SF2) format. | `docs/requirements.md` §1 |
 | 3 | The problem | A number or a quote from a real user | Week 2 charter |
 | 4 | Who it is for | One persona, named, with the job they are trying to do | `docs/requirements.md` personas |
 | 5 | What I committed to | MUST requirement count + the top five by ID | requirements + MoSCoW |
