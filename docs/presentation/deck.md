@@ -13,9 +13,9 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 6 | What I cut, on purpose | Three cut items, each with a one-clause reason | change log |
 | 7 | Architecture | The context/component diagram. Nothing else. | `docs/architecture.md` |
 | 8 | The data model | Entities and relationships, ≤ 8 boxes | technical specification |
-| 9 | Decision 1 | The choice, the alternative, the reason, the cost | `docs/adr/0003-*.md` |
-| 10 | Decision 2 | Same shape. Pick the one you got *wrong* if you have one. | `docs/adr/00NN-*.md` |
-| 11 | The hard part | The problem that ate the most hours, and how it ended | hours log + defect log |
+| 9 | Decision 1 | The converter can import the ROM for its use in SoundFont Conversion using a file path that leads to it. | `docs/adr/0001-*.md` |
+| 10 | Decision 2 | For a ROM to SoundFont converter, it needs to have a list of compatible ROM files for it to be able to extract samples from.  | `docs/adr/0002-*.md` |
+| 11 | The hard part | PCM configuration files & Creating the Skeleton and Building off it | hours log + defect log |
 | 12 | Demo agenda | Three bullets: what they are about to watch it do | demo script |
 | 13 | **DEMO** | Black slide, or a static screenshot. Do not present *through* it. | — |
 | 14 | Verification | Test counts, coverage if you measured it, what is untested | test results |
