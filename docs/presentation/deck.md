@@ -8,7 +8,7 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 1 | Title | ROM to Soundfont Converter, Kevin Xiong, Create a Digital Instrument package using Video Game ROMS, 12/3/2026 | — |
 | 2 | What it is | This application lets users extract a game's ROM file and convert their instruments into a packaged SoundFont (SF2) format. | `docs/requirements.md` §1 |
 | 3 | The problem | "For one that will takes ROMS and turn them into Soundfonts. the problem is that if youre taking the sounds from a specific ROM, and converting them, it may lead to potential copyright issues, and people wouldnt be able to show thier own products if they use copyrighted sound files." | Week 2 charter |
-| 4 | Who it is for | One persona, named, with the job they are trying to do | `docs/requirements.md` personas |
+| 4 | Who it is for | Derek is a new, upcoming game composer who wants to use a video game soundfont in their music. A way to get a raw soundfont by using a ROM of an N64 game. Composers like Tee Lopes and RESOFORCE use soundfonts from games as a part of their music. Other independent content creators make covers of songs using these soundfonts. | `docs/requirements.md` personas |
 | 5 | What I committed to | MUST requirement count + the top five by ID | requirements + MoSCoW |
 | 6 | What I cut, on purpose | Three cut items, each with a one-clause reason | change log |
 | 7 | Architecture | The context/component diagram. Nothing else. | `docs/architecture.md` |
