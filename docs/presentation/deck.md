@@ -16,7 +16,7 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 9 | Decision 1 | The converter can import the ROM for its use in SoundFont Conversion using a file path that leads to it. | `docs/adr/0001-*.md` |
 | 10 | Decision 2 | For a ROM to SoundFont converter, it needs to have a list of compatible ROM files for it to be able to extract samples from.  | `docs/adr/0002-*.md` |
 | 11 | The hard part | PCM configuration files & Creating the Skeleton and Building off it | hours log + defect log |
-| 12 | Demo agenda | Three bullets: what they are about to watch it do | demo script |
+| 12 | Demo agenda | How it Imports a ROM file, how the tool extracts the audio samples, and how it generates the SoundFont | demo script |
 | 13 | **DEMO** | Black slide, or a static screenshot. Do not present *through* it. | — |
 | 14 | Verification | Test counts, coverage if you measured it, what is untested | test results |
 | 15 | Defects | Opened / closed / open-by-severity, and the worst open one | `docs/defect-log.md` |
