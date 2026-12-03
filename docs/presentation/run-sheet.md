@@ -25,7 +25,7 @@ The run sheet is the contract with the clock. Minutes must sum to 30:00 or less.
 | 8 | What did not get done | 1.5 | 25:00 | 17 | "Not every console type ROM file has audio parsing; Version 1.0 only has Game Boy Advance and DS ROM files that can have their samples fully extracted." | KEEP |
 | 9 | Lessons / next 240 hours | 1.5 | 26:30 | 18 | | CUT |
 | 10 | Questions | 3.5 | 30:00 | 19–20 | | KEEP |
-| | **Total** | | | | | |
+| | **Total** | **30.0** | **30:00** | 20 | | |
 
 ---
 
