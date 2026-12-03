@@ -22,7 +22,7 @@ The run sheet is the contract with the clock. Minutes must sum to 30:00 or less.
 | 5 | The two decisions that mattered | 3.0 | 13:00 | 10–12 | "ADR-0001: The converter can import the ROM for its use in SoundFont Conversion using a file path that leads to it." | CUT ADR-0002 |
 | 6 | Live demo | 7.0 | 20:00 | 13 | "All you need to do is copy the path to your ROM file, and paste it within the tool to import the ROM" | KEEP |
 | 7 | Evidence: tests, defects, hours | | | | | KEEP |
-| 8 | What did not get done | | | | | KEEP |
+| 8 | What did not get done | | | | "Not every console type ROM file has audio parsing; so far only the Game Boy Advance and DS ROM files can have their samples extracted." | KEEP |
 | 9 | Lessons / next 240 hours | | | | | CUT |
 | 10 | Questions | | | | | KEEP |
 | | **Total** | | | | | |
