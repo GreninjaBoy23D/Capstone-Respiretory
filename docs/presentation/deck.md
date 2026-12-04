@@ -19,7 +19,7 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 12 | Demo agenda | How it Imports a ROM file, how the tool extracts the audio samples, and how it generates the SoundFont | demo script |
 | 13 | **DEMO** | Black slide, or a static screenshot. Do not present *through* it. | — |
 | 14 | Verification | Test counts, coverage if you measured it, what is untested | test results |
-| 15 | Defects | Opened / closed / open-by-severity, and the worst open one | `docs/defect-log.md` |
+| 15 | Defects | DEF-001: Renaming does not update external sample metadata or manifests that reference the original filename. DEF-002: Invalid or incorrectly structured PCM configuration files can cause extraction failures. | `docs/defect-log.md` |
 | 16 | Non-functional evidence | The measured number for your top NFR, with how you measured | NFR test results |
 | 17 | What did not get done | Three items: what, why, what it would cost to finish | backlog + change log |
 | 18 | Hours, honestly | Planned vs. actual, and the one estimate you blew | hours log |
