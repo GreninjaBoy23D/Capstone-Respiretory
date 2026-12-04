@@ -21,7 +21,7 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 14 | Verification | Test counts, coverage if you measured it, what is untested | test results |
 | 15 | Defects | DEF-001: Renaming does not update external sample metadata or manifests that reference the original filename. DEF-002: Invalid or incorrectly structured PCM configuration files can cause extraction failures. | `docs/defect-log.md` |
 | 16 | Non-functional evidence | The measured number for your top NFR, with how you measured | NFR test results |
-| 17 | What did not get done | Three items: what, why, what it would cost to finish | backlog + change log |
+| 17 | What did not get done | More Compatibility with other console ROM files - This first version only has two compatible ROMs that can have their samples extracted. | backlog + change log |
 | 18 | Hours, honestly | Planned vs. actual, and the one estimate you blew | hours log |
 | 19 | If I had 240 more hours | Three ranked next steps, from the handoff guide | `docs/handoff.md` |
 | 20 | Questions | Contact + repository URL. Leave it up during Q&A. | — |
