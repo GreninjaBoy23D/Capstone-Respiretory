@@ -27,12 +27,12 @@ Rules that are not optional:
 
 | # | Do exactly this | Expect exactly this | Sec | Satisfies | If it fails |
 |---|---|---|---:|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
-| 6 | | | | | |
+| 1 | Go to your ROM files location, and Copy the path. | | | | |
+| 2 | Open the Tool using the cmd file | | | | |
+| 3 | Paste the File Path onto the tool and click Enter | | | | |
+| 4 | Choose whether you want to Preview the Sample | | | | |
+| 5 | Choose whether you want to Rename the Instrument | | | | |
+| 6 | Wait for the Tool to Convert the Extracted Samples into a SoundFont | | | | |
 
 ---
 
