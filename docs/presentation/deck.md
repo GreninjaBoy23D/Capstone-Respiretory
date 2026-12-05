@@ -12,7 +12,13 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 5 | What I committed to | Five MUST Requirments: FR-001, FR-002, FR-003, FR-007, and FR-008 | requirements + MoSCoW |
 | 6 | What I cut, on purpose | Three cut items, each with a one-clause reason | change log |
 | 7 | Architecture | Step 1 - The User Input, Step 2 - The ROM Processing, Step 3 - The Sample Extraction, Step 4 - SoundFont Generation | `docs/architecture.md` |
-| 8 | The data model | Entities and relationships, ≤ 8 boxes | technical specification |
+| 8 | The data model | file-data-access - import the ROM file into the tool (FR-#1 #2 NFR-#2)
+, compatible-roms - detect the imported ROM and make sure its compatible with the tool (NFR-#4).
+, audio-extraction - extract the audio samples from the ROM files (FR-#2)
+, sample-format - Format the audio samples in to MIDI range (FR-#3)
+, soundfont-conversion - generate a SoundFont using the samples extracted from the ROM (FR-#8)
+, error-handling - handle the error while still being able to function when it occurs (FR-#11)
+ | technical specification |
 | 9 | Decision 1 | The converter can import the ROM for its use in SoundFont Conversion using a file path that leads to it. | `docs/adr/0001-*.md` |
 | 10 | Decision 2 | For a ROM to SoundFont converter, it needs to have a list of compatible ROM files for it to be able to extract samples from.  | `docs/adr/0002-*.md` |
 | 11 | The hard part | PCM configuration files & Creating the Skeleton and Building off it | hours log + defect log |
