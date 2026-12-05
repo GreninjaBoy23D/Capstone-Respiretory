@@ -1,9 +1,7 @@
 v1.0.0 Release
 
 Changes:
-
-Added Preview Samples Python Implementation
-
-Added Rename Samples Python Implementation
-
-Added NDS Compatibility with NDS Parsing Python Implementation
+* Implemented NDS Compatibility
+* Implemented Preview and Renaming Samples
+* Added audio_regions.json
+* Edited audio_extractor.py to better encorperate audio_regions.json
