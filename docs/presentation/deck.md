@@ -1,4 +1,4 @@
-# Deck Skeleton — 20 Slides for 30 Minutes
+<img width="1753" height="291" alt="image" src="https://github.com/user-attachments/assets/305d05d9-c5e9-40f9-ba0a-74c2acd8e477" /># Deck Skeleton — 20 Slides for 30 Minutes
 
 Copy into your repository as `docs/presentation/deck-outline.md`, build from it, then export the
 finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling. Twenty is the target.
@@ -23,7 +23,7 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 16 | Non-functional evidence | NFR-REL-04 Satisfied – Imported incompatible file, gets error message and returns to Import. NFR-ACCS-05 Satisfied – Release 1.0 is ready on release as a ZIP file. | NFR test results |
 | 17 | What did not get done | More Compatibility with other console ROM files - This first version only has two compatible ROMs that can have their samples extracted. | backlog + change log |
 | 18 | Hours, honestly | Planned: 240 Hours of Active Development, 60 Hours on Construction.Reality: 48 Days of Development,18 Days of Development in the Release (Around 3-4 Hours of Work per day). Around 200-220 Hours of Active Development on Capstone, 20 Hours on Research.| hours log |
-| 19 | If I had 240 more hours | Three ranked next steps, from the handoff guide | `docs/handoff.md` |
+| 19 | If I had 240 more hours | Fleshed out audio_regions.json to include dedicated game ROMS. More ROM file types available to have samples extracted. Implementing Drumsets.| `docs/handoff.md` |
 | 20 | Questions | Contact + repository URL. Leave it up during Q&A. | — |
 
 **Back-pocket slides (21+, never shown unless asked):** the full requirements table, the traceability
