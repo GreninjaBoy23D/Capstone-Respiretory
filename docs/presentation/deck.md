@@ -1,8 +1,5 @@
 # Deck Skeleton — 20 Slides for 30 Minutes
 
-Copy into your repository as `docs/presentation/deck-outline.md`, build from it, then export the
-finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling. Twenty is the target.
-
 | # | Slide | The one thing on it | Sourced from |
 |---|---|---|---|
 | 1 | Title | ROM to Soundfont Converter, Kevin Xiong, Create a Digital Instrument package using Video Game ROMS, 12/3/2026 | — |
