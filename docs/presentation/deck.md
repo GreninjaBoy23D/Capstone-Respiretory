@@ -20,9 +20,11 @@ finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling.
 | 13 | **DEMO** | Black slide, or a static screenshot. Do not present *through* it. | — |
 | 14 | Verification | Importing ROMS: Importing from File Path is successfull, Identifies file type. Compatibility: Able to detect compatible files, tested with an earlier prototype (able to parse GBA files only) with a NDS file. Audio Extraction: Tested in an earlier version, fixed for the final. SoundFont Generation: Release Version Successful Conversion. | test results |
 | 15 | Defects | DEF-001: Renaming does not update external sample metadata or manifests that reference the original filename. DEF-002: Invalid or incorrectly structured PCM configuration files can cause extraction failures. | `docs/defect-log.md` |
-| 16 | Non-functional evidence | The measured number for your top NFR, with how you measured | NFR test results |
+| 16 | Non-functional evidence | NFR-REL-04 Satisfied – Imported incompatible file, gets error message and returns to Import. NFR-ACCS-05 Satisfied – Release 1.0 is ready on release as a ZIP file. | NFR test results |
 | 17 | What did not get done | More Compatibility with other console ROM files - This first version only has two compatible ROMs that can have their samples extracted. | backlog + change log |
-| 18 | Hours, honestly | Planned vs. actual, and the one estimate you blew | hours log |
+| 18 | Hours, honestly | Planned: 240 Hours of Active Development, 60 Hours on Construction. 
+Reality: 48 Days of Development,18 Days of Development in the Release (Around 3-4 Hours of Work per day). Around 200-220 Hours of Active Development on Capstone, 20 Hours on Research.
+ |
 | 19 | If I had 240 more hours | Three ranked next steps, from the handoff guide | `docs/handoff.md` |
 | 20 | Questions | Contact + repository URL. Leave it up during Q&A. | — |
 
