@@ -14,7 +14,7 @@
 | 10 | Decision 2 | For a ROM to SoundFont converter, it needs to have a list of compatible ROM files for it to be able to extract samples from.  | `docs/adr/0002-*.md` |
 | 11 | The hard part | PCM configuration files & Creating the Skeleton and Building off it | hours log + defect log |
 | 12 | Demo agenda | How it Imports a ROM file, how the tool extracts the audio samples, and how it generates the SoundFont | demo script |
-| 13 | **DEMO** | Black slide, or a static screenshot. Do not present *through* it. | — |
+| 13 | **DEMO** | https://www.youtube.com/watch?v=Ci_gy2AiY9g | — |
 | 14 | Verification | Importing ROMS: Importing from File Path is successfull, Identifies file type. Compatibility: Able to detect compatible files, tested with an earlier prototype (able to parse GBA files only) with a NDS file. Audio Extraction: Tested in an earlier version, fixed for the final. SoundFont Generation: Release Version Successful Conversion. | test results |
 | 15 | Defects | DEF-001: Renaming does not update external sample metadata or manifests that reference the original filename. DEF-002: Invalid or incorrectly structured PCM configuration files can cause extraction failures. | `docs/defect-log.md` |
 | 16 | Non-functional evidence | NFR-REL-04 Satisfied – Imported incompatible file, gets error message and returns to Import. NFR-ACCS-05 Satisfied – Release 1.0 is ready on release as a ZIP file. | NFR test results |
