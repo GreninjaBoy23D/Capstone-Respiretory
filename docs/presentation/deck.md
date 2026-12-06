@@ -1,4 +1,4 @@
-<img width="1753" height="291" alt="image" src="https://github.com/user-attachments/assets/305d05d9-c5e9-40f9-ba0a-74c2acd8e477" /># Deck Skeleton — 20 Slides for 30 Minutes
+Deck Skeleton — 20 Slides for 30 Minutes
 
 Copy into your repository as `docs/presentation/deck-outline.md`, build from it, then export the
 finished deck to `docs/presentation/deck.pdf`. Twenty-two slides is the ceiling. Twenty is the target.
