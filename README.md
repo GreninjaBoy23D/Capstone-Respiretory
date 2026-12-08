@@ -72,7 +72,7 @@ and the result they should get. This is the difference between "it started" and 
 ## 7. Test
 
 ```
-{{test command}}
+pytest -v tests/import_rom.py
 ```
 
 Expected: {{N}} tests, {{N}} passing, {{N}} skipped, about {{N}} seconds.
