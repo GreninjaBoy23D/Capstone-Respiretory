@@ -15,7 +15,7 @@ FR-008
 FR-012
 
 
-# Version 0.9
+# Version v0.9.0 (Candidate Release)
 
 Changes:
 + Implemented imported samples to audio conversion.
