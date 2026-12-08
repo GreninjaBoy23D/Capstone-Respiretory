@@ -1,4 +1,12 @@
 # Test Results
+Importing ROMS: Importing from File Path is successfull, Identifies file type. 
+
+Compatibility: Able to detect compatible files, tested with an earlier prototype (able to parse GBA files only) with a NDS file. 
+
+Audio Extraction: Tested in an earlier version, fixed for the final. SoundFont 
+
+Generation: Release Version Successful Conversion.
+
 
 #!/usr/bin/env python3
 """Verified-requirement coverage from a test traceability matrix.
