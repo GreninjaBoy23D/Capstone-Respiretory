@@ -33,7 +33,9 @@ python "ROM to SoundFont Converter.cmd"
 The one thing you run to answer "is it alive?":
 
 ```
-{{command or curl}}
+python -m compileall -q .
+python --version
+python -m json.tool audio_regions.json
 ```
 
 Healthy looks like: `{{exact output}}`
