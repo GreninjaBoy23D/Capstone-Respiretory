@@ -5,6 +5,7 @@ Changes:
 * Implemented Preview and Renaming Samples
 * Added audio_regions.json
 * Edited audio_extractor.py to fix error: "No audio_regions.json found."
+* As requested from CR-01.md
 
 Functional Requirments Fulfilled:
 FR-001
