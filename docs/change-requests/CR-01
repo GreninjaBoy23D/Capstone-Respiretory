@@ -1,8 +1,30 @@
-Change: Fix audio_reports.json
+# Project: ROM to SoundFont Converter
+Release: v0.9.0 (Candidate Release)
+ID: CR-01
+Change Type: Functional Enhancment
 
-Approval: Approved
+# Change Request - Improve Audio Extraction
 
-Dependencies:
+# v0.9.0 release includes functionality for:
+- Importing video game ROM files.
+- Identifying GBA audio-engine structures.
+- Searching for embedded audio files.
+- Extracting configured PCM audio samples.
+- Converting extracted WAV files into SoundFont 2 (SF2) files.
 
+Current extraction does not fully decode GBA audio system. 
 
-Status: Fixed
+# Reason for change
+Improving reliability and completness of audio extraction.
+
+The current implementation has several limitations:
+1. GBA M4A/Sappy audio samples generally require game-specific decoding.
+2. Raw PCM extraction depends on manually configured sample locations.
+3. Embedded audio extraction does not automatically identify all audio resources stored in a ROM.
+4. SoundFont generation depends on compatible WAV samples being available.
+5. Extracted audio is stored in a shared output directory, which can cause organization issues when importing multiple ROMs.
+
+# Status
+Approval - Approved
+
+Is it Fixed? - Yes (v1.0.0 Release)
