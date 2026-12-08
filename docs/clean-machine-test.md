@@ -76,8 +76,8 @@ After fixing, run the test again — a second clean environment, ideally a secon
 
 | Field | Value |
 |---|---|
-| Date of re-run | |
-| Tester | |
+| Date of re-run | 12/8/2026 |
+| Tester | Kevin Xiong |
 | Time to acceptance action | |
 | Remaining blockers | |
 
