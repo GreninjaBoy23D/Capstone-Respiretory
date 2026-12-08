@@ -67,6 +67,8 @@ guessed; **cosmetic** = noticed something wrong that did not cost time.
 | Friction # | Document changed | Change made | Commit |
 |---|---|---|---|
 | | | | |
+| F-001 | README | Added §6, §7, §9 |  |
+| F-002 | Runbook | Added Health Check Command |  |
 
 ## 6. Re-run
 
