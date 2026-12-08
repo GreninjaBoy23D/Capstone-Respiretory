@@ -64,7 +64,7 @@ jobs:
         run: .\Release v0.9.0 (Canidated Release)\Skeleton.cmd
 ```
 
-Expected: {{exact success line}} — then open {{URL}} and you should see {{what}}.
+Expected: All modules imported successfully. Then open https://github.com/<YOUR-USERNAME>/<YOUR-REPOSITORY>/actions and you should see the ROM to SoundFont Health Check workflow with a green checkmark (<badge color="success">Passed</badge>), indicating that the Python syntax, configuration validation, and module import checks completed successfully.
 
 **Verify it actually works:** {{one concrete action a stranger can take — create a record, run a query —
 and the result they should get. This is the difference between "it started" and "it works."}}
@@ -75,8 +75,8 @@ and the result they should get. This is the difference between "it started" and 
 pytest -v tests/import_rom.py
 ```
 
-Expected: {{N}} tests, {{N}} passing, {{N}} skipped, about {{N}} seconds.
-Known failing/skipped tests and why: {{list, or "none"}}.
+Expected: 0 tests, 0 passing, 0 skipped, about 1 seconds.
+Known failing/skipped tests and why: No passing tests are currently available because an automated test suite has not yet been implemented.
 
 ## 8. Project layout
 
@@ -90,8 +90,8 @@ docs/        specification, architecture, runbook, decision records, ai_usage, d
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| File Error for compatibility | File imported is incompatible with the tool. | {{command or step}} |
-| Broken Loops | Converter miscalculates sample loop points. | {{command or step}} |
+| File Error for compatibility | File imported is incompatible with the tool. | Verify that the ROM uses a supported extension |
+| Broken Loops | Converter miscalculates sample loop points. | Add explicit loop-point metadata so the SoundFont builder can preserve the intended looping section of each WAV sample. |
 
 ## 10. License
 
