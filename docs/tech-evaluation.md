@@ -24,3 +24,8 @@ Seam Inventory
 | Tool to Output |  Write and export the final data. | Yes | Low |
 
 Novelty Load
+| Stage |  Tasks |
+| Scan & Parse ROM'S |  Importing ROM Files & finding Samples |
+| Extract Samples |  extract samples and convert to WAV files |
+| Map & Building |  Map samples to MIDI format & Edit Sample Details |
+| Finishing Up | Build the Soundfont, make it ready to export |
