@@ -1,0 +1,13 @@
+{
+    "regions": [
+        {
+            "name": "example_sample",
+            "offset": 4096,
+            "length": 8192,
+            "sample_rate": 22050,
+            "bits": 8,
+            "channels": 1,
+            "signed": false
+        }
+    ]
+}

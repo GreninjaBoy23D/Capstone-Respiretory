@@ -1,0 +1,12 @@
+{
+    "samples": {
+        "sample_name_without_extension": {
+            "root_key": 60,
+            "key_range": [
+                0,
+                127
+            ],
+            "loop": false
+        }
+    }
+}
