@@ -49,3 +49,12 @@ Soundfont	- A file format that uses sample-based synthesis to play MIDI files, c
 ROM	- A file that contains data from a read-only memory chip, often from video game cartiriges/discs.
 
 MIDI - A Musical Instrument Digital Interface, it is an interface that connects to a wide variety of digitial music for playing, editing, and recording music.
+
+# How to Use
+1. Open up the ROM to SoundFont Folder.cmd file to start
+2. You are prompted to import a ROM file. To import a ROM, copy the path of your ROM file, and paste it on the tool (Note: you need to have the ROM file downloaded before opening this tool to import it).
+3. Wait for the ROM to extract the audio samples. You are prompted to choose whether or not to Rename a sample, press y (for yes) or n (for no) to decide.
+4. If you said yes, use the number keys to select an instrument you want to rename. You can rename it anything you want.
+5. After optionally renaming the sample, you are prompted to choose whether to preview a sample. Just like choosing to rename a sample, press y or n to proceed.
+6. If you said yes, use the number keys to preview a sample.
+7. After optionally previewing a sample, the SoundFont is created. go to imported_roms/soundfont to see your SoundFont
