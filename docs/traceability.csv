@@ -20,7 +20,7 @@ NFR-PORT-06,non-functional,Should, download and/or relocate the tool (and its fi
 NFR-USE-07,non-functional,Must, easy to use for people experienced in creating a soundfont from ROM files and simple enough for those new to making these files,Ch4 usability,,T-101,"dev-tools throttling, 20 loads, record p95",planned
 NFR-REL-08,non-functional,Should, use the exported SoundFont they created in a Music App such as FL Studio or GarageBand ,candicdate interview 2 ,,T-101,"dev-tools throttling, 20 loads, record p95",planned
 NFR-PORT-09,non-functional,Should, separate the SoundFont file from the operating system itself leaving it independent when it is created,Ch4 portability,,T-101,"dev-tools throttling, 20 loads, record p95",planned
-NFR-USE-10,non-functional,Should, convert the ROM into a SoundFont without the the need to know about the ROM's structure,Ch4 usability,,T-101,"dev-tools throttling, 20 loads, record p95",planned
+NFR-USE-10,non-functional,Should, convert the ROM into a SoundFont without the the need to know about the ROM's structure,Ch4 usability,,T-101,"dev-tools throttling, 20 loads, record p95",cut
 NFR-ACCS-11,non-functional,Should,  edit the SoundFont they have created from the tool using applications like PolyPhone,Ch4 accessability,,T-101,"dev-tools throttling, 20 loads, record p95",planned
 NFR-SEC-12,non-functional,Must,  provide file paths for the tool so that it can handle SoundFonts safely in order to prevent unintended access or overwriting ,Ch4 security,,T-101,"dev-tools throttling, 20 loads, record p95",planned
 
