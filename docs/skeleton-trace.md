@@ -1,11 +1,4 @@
-# Walking Skeleton Trace — TEMPLATE
-
-Copy this to `docs/skeleton-trace.md` in your repository. Keep it current for the
-rest of the term; Week 13 grades it as part of the documentation set, and Week 16
-uses it to check that every requirement you claimed is actually reachable.
-
-Replace everything in ANGLE BRACKETS. Delete the PantryPilot example rows once
-your own are in — they are here to show the shape, not to be kept.
+# Walking Skeleton Trace
 
 ---
 
@@ -16,25 +9,13 @@ hard-coded fixture, or a `TODO`. A hop that is not real is a bone that is missin
 
 | # | Hop | Component in my system | Real? | Evidence |
 |---|---|---|---|---|
-| 1 | Client / entry point | `<web page, CLI arg parser, webhook>` | yes / no | `<how you know>` |
-| 2 | Route / dispatch | `<the handler that receives it>` | yes / no | |
-| 3 | Service / domain logic | `<the module that decides something>` | yes / no | |
-| 4 | Data store | `<real DB + real table + seeded row>` | yes / no | |
-| 5 | Response | `<status + payload shape>` | yes / no | |
-| 6 | Rendered result | `<what a human actually sees>` | yes / no | |
-| 7 | External integration | `<third-party API, or "deferred">` | stub / real | |
-
-**Example (PantryPilot — an example project, not yours):**
-
-| # | Hop | Component | Real? | Evidence |
-|---|---|---|---|---|
-| 1 | Client | `/pantry` page, `fetch('/api/items')` | yes | browser network tab |
-| 2 | Route | `GET /api/items` handler | yes | `script/smoke` gets 200 |
-| 3 | Service | `ItemService.listExpiring()` | yes | unit test `list-expiring` |
-| 4 | Data store | SQLite `items`, seeded row "oat milk" | yes | `script/setup` seeds it |
-| 5 | Response | `200`, `[{name, expiresOn}]` | yes | smoke asserts "oat milk" |
-| 6 | Rendered | one `<li>` in the pantry list | yes | screenshot in the PR |
-| 7 | Barcode API | stubbed, returns fixed product | stub | ADR-0004, deferred to Wk 12 |
+| 1 | Client | Run in the File Folders of the Project that is downloaded on a users Computer | yes | `<how you know>` |
+| 2 | Route | When downloading the project, it can be chosen to be put in a specific folder in a users files | yes | |
+| 3 | Service | A Command Prompt file that executes the Python Code | yes | |
+| 4 | Data store | imported_roms folder created after importing a ROM file | yes | |
+| 5 | Response | Extract Audio Files & Convert to SoundFont | yes | |
+| 6 | Rendered | A success line that shows you that you have created the SoundFont | yes | |
+| 7 | External integration | stubbed | stub | |
 
 **Missing bone (the next task):** `<name the first "no" above and the issue number>`
 
