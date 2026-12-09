@@ -1,4 +1,4 @@
-Architectural Drivers
+# Architectural Drivers
 | Driver | Catagory | Description | 
 |---|---|---|
 |Availability|Quality| System must be/remain available 99% of the time|
@@ -6,14 +6,14 @@ Architectural Drivers
 |The User Interaction|Functional| A user can listen, edit, and choose what to export as a SoundFont.|
 |Conversion| Functional | Converts the extracted ROM samples into a compiled SoundFont file that can be exported|
 
-Weighted Evaluation
+# Weighted Evaluation
 | Evaluation Criteria |  Why it matters | Weight | Option A | Option B | 
 |---|---|---|---|---|
 |Program| Supports required functions and adjacencies. |25%|---|---|
 |Data Storage| Allows the tool to be able to go through data imported by ROMs | 15% | --- | --- |
 |User Response | Responds to ROM imports, acts of conversion, and exports. |10%|---|---|
 
-Seam Inventory
+# Seam Inventory
 | Seam |  What has to work | Crossed it before? | Risk |
 | --- |  --- | --- | --- |
 | App to ROM File |  Extracting WAV/audio samples from a ROM file. | Yes | Medium |
@@ -23,8 +23,9 @@ Seam Inventory
 | SF2 Generation to SF2 Builder |  Construct the SoundFont | No | Medium |
 | Tool to Output |  Write and export the final data. | Yes | Low |
 
-Novelty Load
+# Novelty Load
 | Stage |  Tasks |
+| --- |  --- |
 | Scan & Parse ROM'S |  Importing ROM Files & finding Samples |
 | Extract Samples |  extract samples and convert to WAV files |
 | Map & Building |  Map samples to MIDI format & Edit Sample Details |
