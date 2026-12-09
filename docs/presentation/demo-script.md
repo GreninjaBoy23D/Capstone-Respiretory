@@ -11,7 +11,7 @@ Account used:     demo@example.invalid  /  password from the seed script (never 
 Seed command:     ____________________________________________
 Reset command:    ____________________________________________
 Network needed:   [ yes / no ]   Third-party calls during demo: ______________
-Time budget:      ____ minutes    Fallback recording: docs/presentation/demo-fallback.mp4
+Time budget:      5 minutes    Fallback recording: docs/presentation/demo-fallback.mp4
 ```
 
 Rules that are not optional:
