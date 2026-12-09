@@ -6,7 +6,7 @@ A demo without a written script is a demo you are improvising in front of a grad
 ## Header — fill this before you write a single step
 
 ```
-Demo target:      [ local | staging | production ]  ->  URL: ____________________
+Demo target:      [ local ]  ->  URL: ____________________
 Account used:     demo@example.invalid  /  password from the seed script (never a real one)
 Seed command:     ____________________________________________
 Reset command:    ____________________________________________
