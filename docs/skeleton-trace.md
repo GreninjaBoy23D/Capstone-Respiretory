@@ -26,14 +26,14 @@ with no issue is a promise nobody is keeping.
 
 | Req ID | Requirement (short) | Issue | Branch | Verified by | Status |
 |---|---|---|---|---|---|
-| `<FR-1>` | `<one line>` | `#<n>` | `<branch>` | `<test name or "manual">` | not started / in progress / done |
-| FR-4 | List items expiring within 7 days | #12 | `fr-4-expiring-list` | `tests/unit/list-expiring` | done |
-| FR-7 | Add an item from the web form | #14 | `fr-7-add-item` | — | in progress |
-| NFR-2 | First page paint under 2 s on 3G | #21 | — | — | not started |
+| `<FR-1>` | `<one line>` | `#<n>` | `<branch>` | `<test name or "manual">` | done |
+| FR-1 | extract samples | #12 | `fr-1-extract-samples` | — | done |
+| FR-11 | handle errors | #14 | `fr-11-handle-errors` | — | done |
+| NFR-REL-04 | detect incompatible ROMS | — | — | — | done |
 
 ## 3. Skeleton acceptance record
 
-- **Date the skeleton first walked end to end:** `<YYYY-MM-DD>`
+- **Date the skeleton first walked end to end:** `<2026-10-20>`
 - **Commit that made it walk:** `<sha>`
 - **CI run that proved it (URL):** `<link to the green run>`
 - **One red build I caused on purpose, and the fix:** `<red run URL>` -> `<fix sha>`
